@@ -1,21 +1,39 @@
-## Hi, I’m Ignacio Gonzalez <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"> 
+## Hi, I'm Ignacio Gonzalez Barboza <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
+
 <p>
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?&font=IBM+Plex+Sans&color=abcdef&size=20&lines=Welcome+to+my+GitHub+Profile!;I'm+a+Backend+Developer;I'm+also+studying+Software+Engineering" /></a>
+  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Sans&color=abcdef&size=20&lines=Junior+Backend+Developer;Systems+Engineering+student+%40+UNICEN;Go+%C2%B7+Rust+%C2%B7+C%2B%2B+%C2%B7+Docker" alt="Typing SVG" /></a>
 </p>
 
-<p>I am a fourth-year Systems Engineering student with a strong focus on backend architecture and performance optimization. I am deeply passionate about low-level programming with Rust and C++, building fast and reliable system components. In my day-to-day workflow, I thrive in highly customized Unix environments, constantly tweaking my Arch Linux setup to maximize execution speed and terminal efficiency.</p>
+I'm a final-year Systems Engineering student at UNICEN (Tandil, Argentina). In 2026 I worked as a Junior Software Engineer at a software consultancy, and these days I do freelance web work.
 
-## Tech Stack <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="32px"> 
+I mostly enjoy backend and infrastructure: APIs in Go, PostgreSQL, Docker and CI/CD. On the side I like low-level work, so I write small tools in Rust and C++ and keep tweaking my Arch-based Linux setup. Later on I'd like to specialize in DevOps.
+
+🔎 **Open to part-time roles and internships** in backend development, remote or hybrid in Mar del Plata / Tandil.
+
+## Tech Stack
 
 <p align="center">
   <a href="https://skillicons.dev" target="_blank">
-    <img src="https://skillicons.dev/icons?i=rust,cpp,cs,dotnet,java,postgres,bash,linux,arch,github&theme=light" alt="My Skills" />
+    <img src="https://skillicons.dev/icons?i=go,rust,cpp,java,postgres,docker,githubactions,git,bash,linux,arch&theme=light" alt="Go, Rust, C++, Java, PostgreSQL, Docker, GitHub Actions, Git, Bash, Linux, Arch" />
   </a>
 </p>
 
 ## Projects
 
-[![TSP](https://github-readme-stats.vercel.app/api/pin/?username=IgnacioBarboza&repo=TSP&theme=tokyonight)](https://github.com/IgnacioBarboza/TSP) [![Clipboard Manager](https://github-readme-stats.vercel.app/api/pin/?username=IgnacioBarboza&repo=Clipboard-Manager&theme=tokyonight)](https://github.com/IgnacioBarboza/Clipboard-Manager)
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [TPGrupalWeb](https://github.com/IgnacioBarboza/TPGrupalWeb) | Movie database web app with full CRUD over 9 entities, layered architecture and server-side rendering. Built as a pair for a university course. | Go, PostgreSQL, sqlc, Templ, HTMX, Docker Compose, Hurl |
+| [Clipboard Manager](https://github.com/IgnacioBarboza/Clipboard-Manager) | Clipboard manager for Linux (Wayland), split into small crates, with a custom circular buffer for the history. Work in progress. | Rust |
+| [TSP](https://github.com/IgnacioBarboza/TSP) | Genetic algorithm for the Traveling Salesman Problem with pluggable selection, crossover, mutation and replacement operators, plus a Swing GUI to compare runs. Built as a pair. | Java, Swing |
 
-* **TSP (Evolutionary Computation):** An evolutionary algorithm implemented in Java to solve the classic Traveling Salesman Problem. It applies genetic operators to efficiently explore complex combinatorial search spaces.
-* **Clipboard Manager:** A lightweight, modular clipboard utility built in Rust that utilizes a custom circular buffer to manage history without memory bloat. Tailored for high-performance Unix setups, it captures and stores system clipboard events in the background with minimal overhead.
+## Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IgnacioBarboza/IgnacioBarboza/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/IgnacioBarboza/IgnacioBarboza/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/IgnacioBarboza/IgnacioBarboza/output/github-contribution-grid-snake.svg" />
+</picture>
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/ignacio-gonzalez-barboza-691822433/) · [gobanacho@gmail.com](mailto:gobanacho@gmail.com)
